@@ -1,0 +1,55 @@
+{
+  "name": "json-ordered",
+  "version": "0.0.0",
+  "type": "module",
+  "description": "JSON stringify with custom key ordering based on a reference object",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "prepublishOnly": "npm run build && npm test",
+    "build": "tsc -b",
+    "test": "node --import tsx --test",
+    "test:watch": "npm test -- --watch"
+  },
+  "files": [
+    "dist/"
+  ],
+  "keywords": [
+    "json",
+    "stringify",
+    "ordered",
+    "key-order",
+    "object",
+    "serialization"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3"
+  },
+  "directories": {
+    "test": "test"
+  },
+  "dependencies": {
+    "esbuild": "^0.27.2",
+    "get-tsconfig": "^4.13.0",
+    "resolve-pkg-maps": "^1.0.0",
+    "undici-types": "^7.16.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kolodny/json-ordered.git"
+  },
+  "author": "Moshe Kolodny",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/kolodny/json-ordered/issues"
+  },
+  "homepage": "https://github.com/kolodny/json-ordered#readme"
+}
